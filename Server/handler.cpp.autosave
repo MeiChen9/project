@@ -1,0 +1,6 @@
+#include "Msghandler.h"
+
+Handler::Handler()
+{
+
+}
